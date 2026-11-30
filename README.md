@@ -1,16 +1,14 @@
 # Bumi Locomotion for Windows
 
-![Bumi humanoid in an Isaac Sim viewport, with the iteration-800 walking policy](media/cover.png)
+![Third-person simulation of the trained Bumi walking across a flat floor](media/bumi-walk.gif)
 
-Drive a 21-joint Bumi humanoid with the keyboard, then train a walking policy of your own. This Windows project brings together a PPO training task, the **iteration-800 flat-ground policy**, and the robot model in both URDF and simulation-ready OpenUSD. Training runs on Newton MJWarp in Isaac Lab. Interactive playback opens a native Isaac Sim window.
+**Walk Bumi on Windows with WASD, then train your own gait policy in Isaac Lab.** The robot model and pretrained policy are included.
 
-[Windows setup](docs/WINDOWS.md) · [Checkpoint and checksum](checkpoints/README.md) · [Robot model and credits](docs/MODEL.md) · [Validation](docs/VALIDATION.md)
+[Get started on Windows](docs/WINDOWS.md) · [Watch the 720p video](media/bumi-walk.mp4) · [Download the iteration-800 checkpoint](checkpoints/model_800.pt)
 
-## Watch the policy walk
+In the clip, Bumi travels **2.50 m in 6.4 seconds** with a forward command of 0.40 m/s and zero commanded yaw. The full 7.2-second simulated run completed without a reset. [Validation results](docs/VALIDATION.md)
 
-![Third-person playback of the trained Bumi walking across a flat floor](media/bumi-walk.gif)
-
-The iteration-800 policy received a forward command of **0.40 m/s** and a yaw-rate command of zero. In the **6.4 seconds** shown, the robot moved **2.50 m horizontally**. The full 7.2-second simulated rollout completed without a reset. The camera follows Bumi from the side so you can see foot placement and weight transfer. [Watch or download the 720p MP4](media/bumi-walk.mp4)
+The project includes the 21-joint robot in URDF and simulation-ready OpenUSD, a PPO trainer using Newton MJWarp, and keyboard playback in a native Isaac Sim window. [Model and credits](docs/MODEL.md) · [Checkpoint details and checksum](checkpoints/README.md)
 
 ## Try it on Windows
 
