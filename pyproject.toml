@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bumi-locomotion-windows"
+version = "0.1.0"
+description = "Train and replay a PPO gait policy for the 21-DoF Bumi humanoid on Windows."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+authors = [{name = "Bumi Locomotion for Windows contributors"}]
+
+[project.urls]
+Source = "https://github.com/erliangao88-alt/bumi-locomotion-windows"
+
+[tool.setuptools.packages.find]
+where = ["src"]

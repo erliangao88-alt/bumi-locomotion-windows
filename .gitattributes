@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.pt binary
+*.png binary
+*.gif binary
+*.mp4 binary
+*.usdc binary
+*.STL binary
+/assets/vendor/** -text
