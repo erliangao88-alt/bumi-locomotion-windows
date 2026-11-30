@@ -1,0 +1,724 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.1.3"
+    }
+    defaultPrim = "Bumi_V3_0_IsaacLab"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+over "Bumi_V3_0_IsaacLab"
+{
+    over "Geometry"
+    {
+        over "base_link" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsArticulationRootAPI", "NewtonArticulationRootAPI", "PhysicsMassAPI"]
+        )
+        {
+            bool newton:selfCollisionEnabled = 0
+            point3f physics:centerOfMass = (0.0008156417, -0.0001105322, 0.08352916)
+            float3 physics:diagonalInertia = (0.0021803195, 0.0028643322, 0.0036472424)
+            float physics:mass = 1.215661
+            quatf physics:principalAxes = (0.6996391, -0.0008805098, 0.7144685, 0.0062611527)
+
+            over "waist_yaw_link" (
+                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+            )
+            {
+                point3f physics:centerOfMass = (-0.006030196, -0.001342551, 0.1367433)
+                float3 physics:diagonalInertia = (0.012377596, 0.031415403, 0.03570998)
+                float physics:mass = 3.838884
+                quatf physics:principalAxes = (0.73916227, 0.010117668, 0.6734507, -0.00096317916)
+
+                over "l_arm_pitch_link" (
+                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                )
+                {
+                    point3f physics:centerOfMass = (0.005774862, 0.04078573, -0.00006394732)
+                    float3 physics:diagonalInertia = (0.00015878411, 0.00017271258, 0.0001825804)
+                    float physics:mass = 0.3061152
+                    quatf physics:principalAxes = (0.9768942, 0.042034075, 0.017322913, -0.20883201)
+
+                    over "l_arm_roll_link" (
+                        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                    )
+                    {
+                        point3f physics:centerOfMass = (0.0003253168, 0.01944947, -0.05723695)
+                        float3 physics:diagonalInertia = (0.00022757908, 0.0004402355, 0.000489659)
+                        float physics:mass = 0.3563335
+                        quatf physics:principalAxes = (0.5269546, 0.44656798, 0.47776118, 0.54280764)
+
+                        over "l_arm_yaw_link" (
+                            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                        )
+                        {
+                            point3f physics:centerOfMass = (0.007621968, 0.002386257, -0.0550744)
+                            float3 physics:diagonalInertia = (0.0001540621, 0.00019681036, 0.00021925723)
+                            float physics:mass = 0.3194697
+                            quatf physics:principalAxes = (0.5633132, -0.05508009, 0.8238348, 0.03067064)
+
+                            over "l_elbow_pitch_link" (
+                                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                            )
+                            {
+                                point3f physics:centerOfMass = (0.00007205027, 0.001244475, -0.09442433)
+                                float3 physics:diagonalInertia = (0.0001288496, 0.0009636214, 0.0009800185)
+                                float physics:mass = 0.2885922
+                                quatf physics:principalAxes = (0.69799304, -0.042880718, 0.7130134, -0.050782494)
+                            }
+                        }
+                    }
+                }
+
+                over "r_arm_pitch_link" (
+                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                )
+                {
+                    point3f physics:centerOfMass = (0.005774892, -0.04078567, -0.00006363571)
+                    float3 physics:diagonalInertia = (0.00015878388, 0.00017271265, 0.00018257815)
+                    float physics:mass = 0.3061134
+                    quatf physics:principalAxes = (0.9769003, -0.04203299, 0.017263783, 0.20880853)
+
+                    over "r_arm_roll_link" (
+                        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                    )
+                    {
+                        point3f physics:centerOfMass = (0.0003248965, -0.01944891, -0.0572363)
+                        float3 physics:diagonalInertia = (0.00022758766, 0.00044025294, 0.0004896784)
+                        float physics:mass = 0.3563408
+                        quatf physics:principalAxes = (0.44653335, 0.5269724, 0.5427977, 0.47778523)
+
+                        over "r_arm_yaw_link" (
+                            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                        )
+                        {
+                            point3f physics:centerOfMass = (0.00762147, -0.00238619, -0.05507438)
+                            float3 physics:diagonalInertia = (0.00015406658, 0.00019681452, 0.00021926)
+                            float physics:mass = 0.3194769
+                            quatf physics:principalAxes = (0.5633074, 0.05508688, 0.8238384, -0.030666573)
+
+                            over "r_elbow_pitch_link" (
+                                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                            )
+                            {
+                                point3f physics:centerOfMass = (0.00007060878, -0.001241985, -0.09442461)
+                                float3 physics:diagonalInertia = (0.00012885369, 0.0009636572, 0.0009800598)
+                                float physics:mass = 0.2885856
+                                quatf physics:principalAxes = (0.6980011, 0.042868074, 0.7130106, 0.05072206)
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "l_leg_pitch_link" (
+                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+            )
+            {
+                point3f physics:centerOfMass = (0.009056742, -0.005475798, -0.05661019)
+                float3 physics:diagonalInertia = (0.00090491754, 0.0011704318, 0.0015031707)
+                float physics:mass = 0.8658973
+                quatf physics:principalAxes = (0.4807004, 0.30816212, 0.4789159, 0.6667854)
+
+                over "l_leg_roll_link" (
+                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                )
+                {
+                    point3f physics:centerOfMass = (0.0008294945, -0.000037316, -0.07046247)
+                    float3 physics:diagonalInertia = (0.00081320235, 0.0012075045, 0.0014593076)
+                    float physics:mass = 0.7262835
+                    quatf physics:principalAxes = (0.49604914, 0.4931309, 0.50631666, 0.50438136)
+
+                    over "l_leg_yaw_link" (
+                        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                    )
+                    {
+                        point3f physics:centerOfMass = (0.002650843, 0.005537464, -0.08994518)
+                        float3 physics:diagonalInertia = (0.00084792427, 0.0010732575, 0.0012704014)
+                        float physics:mass = 0.9396476
+                        quatf physics:principalAxes = (0.76634645, -0.086909786, 0.6287148, 0.09938583)
+
+                        over "l_knee_pitch_link" (
+                            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                        )
+                        {
+                            point3f physics:centerOfMass = (0.008087727, 0.0008191495, -0.09228828)
+                            float3 physics:diagonalInertia = (0.0014021159, 0.00454527, 0.0045621684)
+                            float physics:mass = 1.307224
+                            quatf physics:principalAxes = (0.70687073, 0.11723106, 0.6901647, 0.101307996)
+
+                            over "l_ankle_pitch_link" (
+                                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                            )
+                            {
+                                point3f physics:centerOfMass = (-0.0002330064, 0.002572413, 0.001211683)
+                                float3 physics:diagonalInertia = (0.000028361068, 0.000031038926, 0.000032509524)
+                                float physics:mass = 0.1801553
+                                quatf physics:principalAxes = (-0.48507375, 0.874352, 0.009126433, 0.01134588)
+
+                                over "l_ankle_roll_link" (
+                                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                                )
+                                {
+                                    point3f physics:centerOfMass = (0.01806589, -0.00000291748, -0.02679242)
+                                    float3 physics:diagonalInertia = (0.00050185784, 0.002309023, 0.002539905)
+                                    float physics:mass = 0.8440191
+                                    quatf physics:principalAxes = (0.99993, -0.00006223488, -0.011831671, -0.00001320919)
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "r_leg_pitch_link" (
+                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+            )
+            {
+                point3f physics:centerOfMass = (0.009055554, 0.005476017, -0.0566098)
+                float3 physics:diagonalInertia = (0.00090492144, 0.0011704606, 0.0015031899)
+                float physics:mass = 0.8659046
+                quatf physics:principalAxes = (0.30811614, 0.48066866, 0.6668161, 0.4789346)
+
+                over "r_leg_roll_link" (
+                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                )
+                {
+                    point3f physics:centerOfMass = (0.0008612892, 0.00003809841, -0.07003093)
+                    float3 physics:diagonalInertia = (0.0008008854, 0.0011890231, 0.0014407822)
+                    float physics:mass = 0.6984906
+                    quatf physics:principalAxes = (0.49283227, 0.4956735, 0.5047797, 0.5065783)
+
+                    over "r_leg_yaw_link" (
+                        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                    )
+                    {
+                        point3f physics:centerOfMass = (0.002650329, -0.005537468, -0.08994589)
+                        float3 physics:diagonalInertia = (0.0008479012, 0.001073211, 0.0012703488)
+                        float physics:mass = 0.9396171
+                        quatf physics:principalAxes = (0.76633275, 0.086935215, 0.62872577, -0.09939948)
+
+                        over "r_knee_pitch_link" (
+                            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                        )
+                        {
+                            point3f physics:centerOfMass = (0.008088816, -0.0008253235, -0.09228835)
+                            float3 physics:diagonalInertia = (0.001402053, 0.0045452476, 0.0045621726)
+                            float physics:mass = 1.307187
+                            quatf physics:principalAxes = (0.7066495, -0.118458524, 0.6900125, -0.102453865)
+
+                            over "r_ankle_pitch_link" (
+                                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                            )
+                            {
+                                point3f physics:centerOfMass = (-0.0002329797, -0.002572427, 0.001211673)
+                                float3 physics:diagonalInertia = (0.000028361048, 0.00003103878, 0.000032509473)
+                                float physics:mass = 0.1801549
+                                quatf physics:principalAxes = (0.87434834, -0.48508027, 0.011344328, 0.009130393)
+
+                                over "r_ankle_roll_link" (
+                                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                                )
+                                {
+                                    point3f physics:centerOfMass = (0.01808309, 0.00002086016, -0.02678408)
+                                    float3 physics:diagonalInertia = (0.00050130906, 0.0023089699, 0.0025394934)
+                                    float physics:mass = 0.8434906
+                                    quatf physics:principalAxes = (0.9999293, 0.00052283524, -0.01187789, 0.00010752698)
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    over "Physics"
+    {
+        def PhysicsRevoluteJoint "waist_yaw_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 28
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/waist_yaw_link>
+            point3f physics:localPos0 = (0, 0, 0.12905)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -89.95438
+            float physics:upperLimit = 89.95438
+            custom float urdf:limit:effort = 28
+            custom float urdf:limit:velocity = 6
+        }
+
+        def PhysicsRevoluteJoint "l_arm_pitch_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 16
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link/waist_yaw_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/waist_yaw_link/l_arm_pitch_link>
+            point3f physics:localPos0 = (0.0010007, 0.083723, 0.17204)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.9914448, 0.13052645, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -179.90875
+            float physics:upperLimit = 89.95438
+            custom float urdf:limit:effort = 16
+            custom float urdf:limit:velocity = 8
+        }
+
+        def PhysicsRevoluteJoint "l_arm_roll_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 16
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link/waist_yaw_link/l_arm_pitch_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/waist_yaw_link/l_arm_pitch_link/l_arm_roll_link>
+            point3f physics:localPos0 = (-0.0010007, 0.044, 5.551115e-17)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.9914448, -0.13052645, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -8.021409
+            float physics:upperLimit = 111.15381
+            custom float urdf:limit:effort = 16
+            custom float urdf:limit:velocity = 8
+        }
+
+        def PhysicsRevoluteJoint "l_arm_yaw_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 16
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link/waist_yaw_link/l_arm_pitch_link/l_arm_roll_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/waist_yaw_link/l_arm_pitch_link/l_arm_roll_link/l_arm_yaw_link>
+            point3f physics:localPos0 = (0.0010007, 0.023135, -0.092344)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.99904823, 0.043619126, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -89.95438
+            float physics:upperLimit = 89.95438
+            custom float urdf:limit:effort = 16
+            custom float urdf:limit:velocity = 8
+        }
+
+        def PhysicsRevoluteJoint "l_elbow_pitch_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 16
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link/waist_yaw_link/l_arm_pitch_link/l_arm_roll_link/l_arm_yaw_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/waist_yaw_link/l_arm_pitch_link/l_arm_roll_link/l_arm_yaw_link/l_elbow_pitch_link>
+            point3f physics:localPos0 = (0.010308, 0, -0.061252)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -129.48846
+            float physics:upperLimit = 0
+            custom float urdf:limit:effort = 16
+            custom float urdf:limit:velocity = 8
+        }
+
+        def PhysicsRevoluteJoint "r_arm_pitch_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 16
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link/waist_yaw_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/waist_yaw_link/r_arm_pitch_link>
+            point3f physics:localPos0 = (0.0010007, -0.083723, 0.17204)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.9914448, -0.13052645, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -179.90875
+            float physics:upperLimit = 89.95438
+            custom float urdf:limit:effort = 16
+            custom float urdf:limit:velocity = 8
+        }
+
+        def PhysicsRevoluteJoint "r_arm_roll_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 16
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link/waist_yaw_link/r_arm_pitch_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/waist_yaw_link/r_arm_pitch_link/r_arm_roll_link>
+            point3f physics:localPos0 = (-0.0010007, -0.044, 5.551115e-17)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.9914448, 0.13052645, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -111.15381
+            float physics:upperLimit = 8.021409
+            custom float urdf:limit:effort = 16
+            custom float urdf:limit:velocity = 8
+        }
+
+        def PhysicsRevoluteJoint "r_arm_yaw_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 16
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link/waist_yaw_link/r_arm_pitch_link/r_arm_roll_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/waist_yaw_link/r_arm_pitch_link/r_arm_roll_link/r_arm_yaw_link>
+            point3f physics:localPos0 = (0.0010007, -0.023135, -0.092344)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.99904823, -0.043619126, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -89.95438
+            float physics:upperLimit = 89.95438
+            custom float urdf:limit:effort = 16
+            custom float urdf:limit:velocity = 8
+        }
+
+        def PhysicsRevoluteJoint "r_elbow_pitch_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 16
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link/waist_yaw_link/r_arm_pitch_link/r_arm_roll_link/r_arm_yaw_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/waist_yaw_link/r_arm_pitch_link/r_arm_roll_link/r_arm_yaw_link/r_elbow_pitch_link>
+            point3f physics:localPos0 = (0.010308, 0, -0.061252)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -129.48846
+            float physics:upperLimit = 0
+            custom float urdf:limit:effort = 16
+            custom float urdf:limit:velocity = 8
+        }
+
+        def PhysicsRevoluteJoint "l_leg_pitch_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 35
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/l_leg_pitch_link>
+            point3f physics:localPos0 = (0.0010184, 0.1, 0.03875)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -119.74818
+            float physics:upperLimit = 119.74818
+            custom float urdf:limit:effort = 35
+            custom float urdf:limit:velocity = 8
+        }
+
+        def PhysicsRevoluteJoint "l_leg_roll_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 35
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link/l_leg_pitch_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/l_leg_pitch_link/l_leg_roll_link>
+            point3f physics:localPos0 = (0, 0, -0.0665)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -37.815216
+            float physics:upperLimit = 89.95438
+            custom float urdf:limit:effort = 35
+            custom float urdf:limit:velocity = 8
+        }
+
+        def PhysicsRevoluteJoint "l_leg_yaw_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 35
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link/l_leg_pitch_link/l_leg_roll_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/l_leg_pitch_link/l_leg_roll_link/l_leg_yaw_link>
+            point3f physics:localPos0 = (0, 0, -0.098)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -144.95833
+            float physics:upperLimit = 144.95833
+            custom float urdf:limit:effort = 35
+            custom float urdf:limit:velocity = 8
+        }
+
+        def PhysicsRevoluteJoint "l_knee_pitch_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 35
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link/l_leg_pitch_link/l_leg_roll_link/l_leg_yaw_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/l_leg_pitch_link/l_leg_roll_link/l_leg_yaw_link/l_knee_pitch_link>
+            point3f physics:localPos0 = (0, 0, -0.101)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 128.34254
+            custom float urdf:limit:effort = 35
+            custom float urdf:limit:velocity = 8
+        }
+
+        def PhysicsRevoluteJoint "l_ankle_pitch_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 18
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link/l_leg_pitch_link/l_leg_roll_link/l_leg_yaw_link/l_knee_pitch_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/l_leg_pitch_link/l_leg_roll_link/l_leg_yaw_link/l_knee_pitch_link/l_ankle_pitch_link>
+            point3f physics:localPos0 = (0.00066801, -0.0005, -0.20237)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -55.00395
+            float physics:upperLimit = 25.210142
+            custom float urdf:limit:effort = 18
+            custom float urdf:limit:velocity = 8
+        }
+
+        def PhysicsRevoluteJoint "l_ankle_roll_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 18
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link/l_leg_pitch_link/l_leg_roll_link/l_leg_yaw_link/l_knee_pitch_link/l_ankle_pitch_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/l_leg_pitch_link/l_leg_roll_link/l_leg_yaw_link/l_knee_pitch_link/l_ankle_pitch_link/l_ankle_roll_link>
+            point3f physics:localPos0 = (0, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -9.740282
+            float physics:upperLimit = 9.740282
+            custom float urdf:limit:effort = 18
+            custom float urdf:limit:velocity = 8
+        }
+
+        def PhysicsRevoluteJoint "r_leg_pitch_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 35
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/r_leg_pitch_link>
+            point3f physics:localPos0 = (0.0010184, -0.1, 0.03875)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -119.74818
+            float physics:upperLimit = 119.74818
+            custom float urdf:limit:effort = 35
+            custom float urdf:limit:velocity = 8
+        }
+
+        def PhysicsRevoluteJoint "r_leg_roll_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 35
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link/r_leg_pitch_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/r_leg_pitch_link/r_leg_roll_link>
+            point3f physics:localPos0 = (0, 0, -0.0665)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -89.95438
+            float physics:upperLimit = 37.815216
+            custom float urdf:limit:effort = 35
+            custom float urdf:limit:velocity = 8
+        }
+
+        def PhysicsRevoluteJoint "r_leg_yaw_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 35
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link/r_leg_pitch_link/r_leg_roll_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/r_leg_pitch_link/r_leg_roll_link/r_leg_yaw_link>
+            point3f physics:localPos0 = (0, 0, -0.098)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -144.95833
+            float physics:upperLimit = 144.95833
+            custom float urdf:limit:effort = 35
+            custom float urdf:limit:velocity = 8
+        }
+
+        def PhysicsRevoluteJoint "r_knee_pitch_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 35
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link/r_leg_pitch_link/r_leg_roll_link/r_leg_yaw_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/r_leg_pitch_link/r_leg_roll_link/r_leg_yaw_link/r_knee_pitch_link>
+            point3f physics:localPos0 = (0, 0, -0.101)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 128.34254
+            custom float urdf:limit:effort = 35
+            custom float urdf:limit:velocity = 8
+        }
+
+        def PhysicsRevoluteJoint "r_ankle_pitch_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 18
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link/r_leg_pitch_link/r_leg_roll_link/r_leg_yaw_link/r_knee_pitch_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/r_leg_pitch_link/r_leg_roll_link/r_leg_yaw_link/r_knee_pitch_link/r_ankle_pitch_link>
+            point3f physics:localPos0 = (0.00066801, 0.0005, -0.20237)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -55.00395
+            float physics:upperLimit = 25.210142
+            custom float urdf:limit:effort = 18
+            custom float urdf:limit:velocity = 8
+        }
+
+        def PhysicsRevoluteJoint "r_ankle_roll_joint" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.017453292
+            float drive:angular:physics:maxForce = 18
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            custom rel physics:body0
+            prepend rel physics:body0 = </Bumi_V3_0_IsaacLab/Geometry/base_link/r_leg_pitch_link/r_leg_roll_link/r_leg_yaw_link/r_knee_pitch_link/r_ankle_pitch_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </Bumi_V3_0_IsaacLab/Geometry/base_link/r_leg_pitch_link/r_leg_roll_link/r_leg_yaw_link/r_knee_pitch_link/r_ankle_pitch_link/r_ankle_roll_link>
+            point3f physics:localPos0 = (0, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -9.740282
+            float physics:upperLimit = 9.740282
+            custom float urdf:limit:effort = 18
+            custom float urdf:limit:velocity = 8
+        }
+    }
+}
+
